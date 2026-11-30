@@ -15584,9 +15584,9 @@ entries:
     version: 1.1.1
   konfigurator:
   - apiVersion: v1
-    created: "2026-11-30T08:20:03.671508708Z"
+    created: "2026-11-30T08:20:53.223386643Z"
     description: Konfigurator chart that runs on kubernetes
-    digest: fb139c12232da05024f6beb3536aba403a1a2c1f361da2c7bd2b4aba7b9cbaa2
+    digest: 08e3b4a89b2af40fbe2098fa6a832550e140cb44f69195f143045e54f280120d
     home: https://github.com/stakater/konfigurator
     icon: https://raw.githubusercontent.com/stakater/Konfigurator/master/assets/web/Konfigurator-round-100px.png
     keywords:
@@ -35513,4 +35513,4 @@ entries:
     urls:
     - https://stakater.github.io/stakater-charts/xposer-0.0.1.tgz
     version: 0.0.1
-generated: "2026-11-30T08:20:03.67103988Z"
+generated: "2026-11-30T08:20:53.22288575Z"
